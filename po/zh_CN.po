@@ -1,0 +1,89 @@
+msgid ""
+msgstr "Project-Id-Version: dali-team-language-test 1.0\nLanguage: zh_CN\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPO-Revision-Date: 2026-12-09 00:00+0900\nLast-Translator: DALi integration test\nLanguage-Team: DALi\n"
+
+msgid "SID_TITLE"
+msgstr "语言工作室"
+
+msgid "SID_WELCOME"
+msgstr "欢迎回家"
+
+msgid "SID_DESCRIPTION"
+msgstr "发现故事、音乐与多彩的语言世界。"
+
+msgid "SID_LANGUAGE"
+msgstr "语言"
+
+msgid "SID_DIRECTION"
+msgstr "方向"
+
+msgid "SID_OVERVIEW"
+msgstr "概览"
+
+msgid "SID_FONTS"
+msgstr "字体"
+
+msgid "SID_FEATURES"
+msgstr "文本功能"
+
+msgid "SID_MOVIES"
+msgstr "今晚的电影"
+
+msgid "SID_MUSIC"
+msgstr "你的音乐"
+
+msgid "SID_EXPLORE"
+msgstr "探索世界"
+
+msgid "SID_PLACEHOLDER"
+msgstr "输入搜索内容"
+
+msgid "SID_MEMBER"
+msgstr "重启 View"
+
+msgid "SID_HINT"
+msgstr "方向键：移动 · 确认：编辑 / 执行 · 返回：退出编辑 / 页面"
+
+msgid "SID_EDIT_HINT"
+msgstr "编辑中：方向键修改 · 确认 / 返回结束"
+
+msgid "FIX_CJK"
+msgstr "骨 直 令 道 海 曜 門  遍返近述辺  令冷鈴雨雪"
+
+msgid "FIX_MIXED"
+msgstr "ABC 123 骨 直 令 · 한국어 日本語 中文 English"
+
+msgid "FIX_CYRILLIC"
+msgstr "б г д п т   бгдпт БГДПТ"
+
+msgid "FIX_ARABIC"
+msgstr "السلام عليكم · لا لأ لإ لآ · فارسی ایران می‌روم"
+
+msgid "FIX_COMPLEX"
+msgstr "हिन्दी क्ष त्र ज्ञ श्र · ภาษาไทย กำ น้ำ · é é ffi fi fl"
+
+msgid "FIX_BIDI"
+msgstr "English 123 العربية ٤٥٦ فارسی 中文 한국어"
+
+msgid "FIX_EMOJI"
+msgstr "😀 ❤️ ♥︎ 🇰🇷 🇯🇵 👍🏽 👨‍👩‍👧‍👦 🧑🏽‍💻 ABC 骨"
+
+msgid "FIX_LONG"
+msgstr "ABC 骨 直 令 道 海 曜 門 — 한글 日本語 中文 العربية हिन्दी ภาษาไทย — A long title for ellipsis 0123456789"
+
+msgid "FIX_MULTILINE"
+msgstr "骨 直 令 道 海 曜 門 · First line\n한국어 日本語 中文 العربية · Second line\nThird line 1234567890"
+
+msgid "FIX_INPUT"
+msgstr "ABC 123 骨 · 한글 日本語 العربية"
+
+msgid "FIX_NFC"
+msgstr "é Å 가 café"
+
+msgid "FIX_NFD"
+msgstr "é Å 가 café"
+
+msgid "SID_SYSTEM_READONLY"
+msgstr "系统语言 · 只读"
+
+msgid "SID_ALIAS"
+msgstr "字体别名 · 400 / 500 / 600 / 700"

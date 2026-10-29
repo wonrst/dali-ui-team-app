@@ -1,0 +1,89 @@
+msgid ""
+msgstr "Project-Id-Version: dali-team-language-test 1.0\nLanguage: th_TH\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPO-Revision-Date: 2026-12-09 00:00+0900\nLast-Translator: DALi integration test\nLanguage-Team: DALi\n"
+
+msgid "SID_TITLE"
+msgstr "สตูดิโอภาษา"
+
+msgid "SID_WELCOME"
+msgstr "ยินดีต้อนรับกลับบ้าน"
+
+msgid "SID_DESCRIPTION"
+msgstr "ค้นพบเรื่องราว ดนตรี และโลกแห่งภาษา"
+
+msgid "SID_LANGUAGE"
+msgstr "ภาษา"
+
+msgid "SID_DIRECTION"
+msgstr "ทิศทาง"
+
+msgid "SID_OVERVIEW"
+msgstr "ภาพรวม"
+
+msgid "SID_FONTS"
+msgstr "แบบอักษร"
+
+msgid "SID_FEATURES"
+msgstr "คุณสมบัติข้อความ"
+
+msgid "SID_MOVIES"
+msgstr "ภาพยนตร์คืนนี้"
+
+msgid "SID_MUSIC"
+msgstr "เพลงของคุณ"
+
+msgid "SID_EXPLORE"
+msgstr "สำรวจโลก"
+
+msgid "SID_PLACEHOLDER"
+msgstr "พิมพ์เพื่อค้นหา"
+
+msgid "SID_MEMBER"
+msgstr "เริ่ม View ใหม่"
+
+msgid "SID_HINT"
+msgstr "ลูกศร: ย้าย · ตกลง: แก้ไข / ทำงาน · ย้อนกลับ: ออก"
+
+msgid "SID_EDIT_HINT"
+msgstr "กำลังแก้ไข: ลูกศรเปลี่ยนค่า · ตกลง / ย้อนกลับเพื่อจบ"
+
+msgid "FIX_CJK"
+msgstr "骨 直 令 道 海 曜 門  遍返近述辺  令冷鈴雨雪"
+
+msgid "FIX_MIXED"
+msgstr "ABC 123 骨 直 令 · 한국어 日本語 中文 English"
+
+msgid "FIX_CYRILLIC"
+msgstr "б г д п т   бгдпт БГДПТ"
+
+msgid "FIX_ARABIC"
+msgstr "السلام عليكم · لا لأ لإ لآ · فارسی ایران می‌روم"
+
+msgid "FIX_COMPLEX"
+msgstr "हिन्दी क्ष त्र ज्ञ श्र · ภาษาไทย กำ น้ำ · é é ffi fi fl"
+
+msgid "FIX_BIDI"
+msgstr "English 123 العربية ٤٥٦ فارسی 中文 한국어"
+
+msgid "FIX_EMOJI"
+msgstr "😀 ❤️ ♥︎ 🇰🇷 🇯🇵 👍🏽 👨‍👩‍👧‍👦 🧑🏽‍💻 ABC 骨"
+
+msgid "FIX_LONG"
+msgstr "ABC 骨 直 令 道 海 曜 門 — 한글 日本語 中文 العربية हिन्दी ภาษาไทย — A long title for ellipsis 0123456789"
+
+msgid "FIX_MULTILINE"
+msgstr "骨 直 令 道 海 曜 門 · First line\n한국어 日本語 中文 العربية · Second line\nThird line 1234567890"
+
+msgid "FIX_INPUT"
+msgstr "ABC 123 骨 · 한글 日本語 العربية"
+
+msgid "FIX_NFC"
+msgstr "é Å 가 café"
+
+msgid "FIX_NFD"
+msgstr "é Å 가 café"
+
+msgid "SID_SYSTEM_READONLY"
+msgstr "ภาษาระบบ · อ่านอย่างเดียว"
+
+msgid "SID_ALIAS"
+msgstr "ชื่อแบบอักษร · 400 / 500 / 600 / 700"

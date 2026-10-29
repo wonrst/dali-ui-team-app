@@ -1,0 +1,89 @@
+msgid ""
+msgstr "Project-Id-Version: dali-team-language-test 1.0\nLanguage: en_US\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPO-Revision-Date: 2026-12-09 00:00+0900\nLast-Translator: DALi integration test\nLanguage-Team: DALi\n"
+
+msgid "SID_TITLE"
+msgstr "Language studio"
+
+msgid "SID_WELCOME"
+msgstr "Welcome home"
+
+msgid "SID_DESCRIPTION"
+msgstr "Discover stories, music and a world of languages."
+
+msgid "SID_LANGUAGE"
+msgstr "Language"
+
+msgid "SID_DIRECTION"
+msgstr "Direction"
+
+msgid "SID_OVERVIEW"
+msgstr "Overview"
+
+msgid "SID_FONTS"
+msgstr "Fonts"
+
+msgid "SID_FEATURES"
+msgstr "Text features"
+
+msgid "SID_MOVIES"
+msgstr "Tonight’s cinema"
+
+msgid "SID_MUSIC"
+msgstr "Your soundtrack"
+
+msgid "SID_EXPLORE"
+msgstr "Explore the world"
+
+msgid "SID_PLACEHOLDER"
+msgstr "Search or type here"
+
+msgid "SID_MEMBER"
+msgstr "Restart View"
+
+msgid "SID_HINT"
+msgstr "Arrows: navigate · OK: edit / activate · Back: leave edit / page"
+
+msgid "SID_EDIT_HINT"
+msgstr "Editing: arrows change value · OK / Back finish"
+
+msgid "FIX_CJK"
+msgstr "骨 直 令 道 海 曜 門  遍返近述辺  令冷鈴雨雪"
+
+msgid "FIX_MIXED"
+msgstr "ABC 123 骨 直 令 · 한국어 日本語 中文 English"
+
+msgid "FIX_CYRILLIC"
+msgstr "б г д п т   бгдпт БГДПТ"
+
+msgid "FIX_ARABIC"
+msgstr "السلام عليكم · لا لأ لإ لآ · فارسی ایران می‌روم"
+
+msgid "FIX_COMPLEX"
+msgstr "हिन्दी क्ष त्र ज्ञ श्र · ภาษาไทย กำ น้ำ · é é ffi fi fl"
+
+msgid "FIX_BIDI"
+msgstr "English 123 العربية ٤٥٦ فارسی 中文 한국어"
+
+msgid "FIX_EMOJI"
+msgstr "😀 ❤️ ♥︎ 🇰🇷 🇯🇵 👍🏽 👨‍👩‍👧‍👦 🧑🏽‍💻 ABC 骨"
+
+msgid "FIX_LONG"
+msgstr "ABC 骨 直 令 道 海 曜 門 — 한글 日本語 中文 العربية हिन्दी ภาษาไทย — A long title for ellipsis 0123456789"
+
+msgid "FIX_MULTILINE"
+msgstr "骨 直 令 道 海 曜 門 · First line\n한국어 日本語 中文 العربية · Second line\nThird line 1234567890"
+
+msgid "FIX_INPUT"
+msgstr "ABC 123 骨 · 한글 日本語 العربية"
+
+msgid "FIX_NFC"
+msgstr "é Å 가 café"
+
+msgid "FIX_NFD"
+msgstr "é Å 가 café"
+
+msgid "SID_SYSTEM_READONLY"
+msgstr "System language · read only"
+
+msgid "SID_ALIAS"
+msgstr "Font alias · 400 / 500 / 600 / 700"

@@ -1,0 +1,89 @@
+msgid ""
+msgstr "Project-Id-Version: dali-team-language-test 1.0\nLanguage: ko_KR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPO-Revision-Date: 2026-12-09 00:00+0900\nLast-Translator: DALi integration test\nLanguage-Team: DALi\n"
+
+msgid "SID_TITLE"
+msgstr "언어 스튜디오"
+
+msgid "SID_WELCOME"
+msgstr "홈에 오신 것을 환영합니다"
+
+msgid "SID_DESCRIPTION"
+msgstr "이야기와 음악, 다양한 언어의 세계를 만나 보세요."
+
+msgid "SID_LANGUAGE"
+msgstr "언어"
+
+msgid "SID_DIRECTION"
+msgstr "방향"
+
+msgid "SID_OVERVIEW"
+msgstr "둘러보기"
+
+msgid "SID_FONTS"
+msgstr "글꼴"
+
+msgid "SID_FEATURES"
+msgstr "텍스트 기능"
+
+msgid "SID_MOVIES"
+msgstr "오늘의 영화"
+
+msgid "SID_MUSIC"
+msgstr "나의 음악"
+
+msgid "SID_EXPLORE"
+msgstr "세상 둘러보기"
+
+msgid "SID_PLACEHOLDER"
+msgstr "검색어를 입력하세요"
+
+msgid "SID_MEMBER"
+msgstr "View 재시작"
+
+msgid "SID_HINT"
+msgstr "방향키: 이동 · 확인: 편집 / 실행 · 뒤로: 편집 / 페이지 나가기"
+
+msgid "SID_EDIT_HINT"
+msgstr "편집 중: 방향키로 변경 · 확인 / 뒤로로 종료"
+
+msgid "FIX_CJK"
+msgstr "骨 直 令 道 海 曜 門  遍返近述辺  令冷鈴雨雪"
+
+msgid "FIX_MIXED"
+msgstr "ABC 123 骨 直 令 · 한국어 日本語 中文 English"
+
+msgid "FIX_CYRILLIC"
+msgstr "б г д п т   бгдпт БГДПТ"
+
+msgid "FIX_ARABIC"
+msgstr "السلام عليكم · لا لأ لإ لآ · فارسی ایران می‌روم"
+
+msgid "FIX_COMPLEX"
+msgstr "हिन्दी क्ष त्र ज्ञ श्र · ภาษาไทย กำ น้ำ · é é ffi fi fl"
+
+msgid "FIX_BIDI"
+msgstr "English 123 العربية ٤٥٦ فارسی 中文 한국어"
+
+msgid "FIX_EMOJI"
+msgstr "😀 ❤️ ♥︎ 🇰🇷 🇯🇵 👍🏽 👨‍👩‍👧‍👦 🧑🏽‍💻 ABC 骨"
+
+msgid "FIX_LONG"
+msgstr "ABC 骨 直 令 道 海 曜 門 — 한글 日本語 中文 العربية हिन्दी ภาษาไทย — A long title for ellipsis 0123456789"
+
+msgid "FIX_MULTILINE"
+msgstr "骨 直 令 道 海 曜 門 · First line\n한국어 日本語 中文 العربية · Second line\nThird line 1234567890"
+
+msgid "FIX_INPUT"
+msgstr "ABC 123 骨 · 한글 日本語 العربية"
+
+msgid "FIX_NFC"
+msgstr "é Å 가 café"
+
+msgid "FIX_NFD"
+msgstr "é Å 가 café"
+
+msgid "SID_SYSTEM_READONLY"
+msgstr "시스템 언어 · 읽기 전용"
+
+msgid "SID_ALIAS"
+msgstr "폰트 별칭 · 400 / 500 / 600 / 700"
