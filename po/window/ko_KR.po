@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: dali-ui-team-window 1.1.0\n"
+"PO-Revision-Date: 2026-12-23 16:00+0900\n"
+"Last-Translator: DALi Team\n"
+"Language-Team: DALi Team\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Window Member"
+msgstr "윈도우 멤버"
+
+msgid "Hello, world!"
+msgstr "안녕하세요!"
+
+msgid "Use Up and Down to choose a language, then press Enter."
+msgstr "위아래 방향키로 언어를 선택한 뒤 Enter 키를 누르세요."
+
+msgid "English"
+msgstr "영어"
+
+msgid "Korean"
+msgstr "한국어"
+
+msgid "Arabic"
+msgstr "아랍어"
+
+msgid "This language is unavailable."
+msgstr "이 언어를 사용할 수 없습니다."
